@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/plant-store/static/css/main.ed9f2902.css",
+    "main.js": "/plant-store/static/js/main.457f9e21.js",
+    "static/media/hero-banner.png": "/plant-store/static/media/hero-banner.39991a7255964da0132b.png",
+    "static/media/hands-with-lopaty.png": "/plant-store/static/media/hands-with-lopaty.98b02865b2f21f41a13f.png",
+    "index.html": "/plant-store/index.html",
+    "main.ed9f2902.css.map": "/plant-store/static/css/main.ed9f2902.css.map",
+    "main.457f9e21.js.map": "/plant-store/static/js/main.457f9e21.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ed9f2902.css",
+    "static/js/main.457f9e21.js"
+  ]
+}
